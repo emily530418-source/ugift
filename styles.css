@@ -1,0 +1,60 @@
+
+/* Simple responsive styles for UGift MVP */
+:root{
+  --accent:#2b7cff;
+  --muted:#666;
+  --bg:#f7f8fb;
+  --card:#fff;
+  --maxw:1100px;
+}
+*{box-sizing:border-box}
+body{font-family:Arial, "Noto Sans TC", "Microsoft JhengHei", sans-serif;margin:0;background:var(--bg);color:#111}
+.container{max-width:var(--maxw);margin:0 auto;padding:16px}
+.site-header{background:#fff;border-bottom:1px solid #e6e9ef}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-mark{background:var(--accent);color:#fff;padding:8px 10px;font-weight:700;border-radius:6px}
+.logo-text .zh{font-weight:700}
+.logo-text .en{font-size:12px;color:var(--muted)}
+.controls{display:flex;gap:8px;align-items:center}
+.lang-toggle button{border:1px solid #ddd;padding:6px 8px;border-radius:6px;background:#fff;cursor:pointer}
+.lang-toggle button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn{padding:8px 12px;border-radius:6px;border:1px solid #ddd;background:#fff;cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn.outline{background:transparent;border:1px solid #ccc}
+
+.hero{background:linear-gradient(90deg,#fff,#fbfdff);border-radius:8px;padding:20px;margin:16px 0}
+.lead{color:var(--muted);margin-top:6px}
+.quick-filters{margin-top:12px;display:flex;gap:8px}
+.quick-filters .filter{border:1px solid #ddd;padding:8px 10px;border-radius:6px;background:#fff;cursor:pointer}
+.quick-filters .filter.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.card{background:var(--card);padding:12px;border-radius:8px;border:1px solid #eef;box-shadow:0 1px 2px rgba(10,10,10,0.03)}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:6px}
+.card h3{margin:8px 0 4px;font-size:16px}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card .cta-row{display:flex;gap:8px;justify-content:space-between;align-items:center}
+
+.how-it-works{margin:30px 0;padding:12px;background:#fff;border-radius:8px;border:1px solid #eef}
+
+.inquiry-drawer{position:fixed;right:18px;bottom:18px;width:360px;max-width:90vw;background:#fff;border-radius:10px;box-shadow:0 8px 30px rgba(10,10,10,0.12);overflow:hidden;z-index:60}
+.inquiry-drawer.hidden{display:none}
+.drawer-header{display:flex;align-items:center;justify-content:space-between;padding:12px;border-bottom:1px solid #f0f0f0}
+.drawer-body{padding:12px;max-height:70vh;overflow:auto}
+.inquiry-item{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.inquiry-item img{width:64px;height:64px;border-radius:6px;object-fit:cover}
+.field{display:block;margin:8px 0}
+.field input{width:100%;padding:8px;border-radius:6px;border:1px solid #ddd}
+
+.actions-row{display:flex;gap:8px;margin-top:10px;justify-content:space-between}
+.muted{font-size:12px;color:var(--muted)}
+
+.site-footer{padding:18px;text-align:center;color:var(--muted);margin-top:36px}
+
+/* small screens */
+@media (max-width:600px){
+  .header-inner{padding:10px}
+  .card img{height:120px}
+  .inquiry-drawer{left:10px;right:10px;width:auto;bottom:10px}
+}

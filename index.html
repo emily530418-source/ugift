@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UGift — 企業禮品採購平台 / Corporate Gift Procurement</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark">UG</span>
+        <div class="logo-text">
+          <div class="zh">UGift</div>
+          <div class="en">Corporate Gift Hub</div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="lang-toggle">
+          <button id="lang-zh" class="active">繁中</button>
+          <button id="lang-en">EN</button>
+        </div>
+        <button id="view-inquiry" class="btn">查看詢價單 / Inquiry</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero">
+      <h1 class="zh">一站式企業禮品採購</h1>
+      <h1 class="en hidden">One-stop Corporate Gift Procurement</h1>
+      <p class="lead zh">依預算、場合快速選品並一次詢價多家供應商。</p>
+      <p class="lead en hidden">Find gifts by budget or occasion and request quotes from multiple vendors at once.</p>
+
+      <div class="quick-filters">
+        <button class="filter active" data-filter="all">全部 / All</button>
+        <button class="filter" data-filter="A">年節禮盒 / Festive Boxes</button>
+        <button class="filter" data-filter="C">會議贈品 / Conference Gifts</button>
+      </div>
+    </section>
+
+    <section id="products" class="products-grid">
+      <!-- Products will be injected by JS -->
+    </section>
+
+    <section class="how-it-works">
+      <h2 class="zh">流程摘要</h2>
+      <h2 class="en hidden">How it works</h2>
+      <ol>
+        <li class="zh">選品 → 建立詢價單 → 系統比價 → 接收報價</li>
+        <li class="en hidden">Select items → Create inquiry → Platform compares → Receive quotes</li>
+      </ol>
+    </section>
+  </main>
+
+  <aside id="inquiry-drawer" class="inquiry-drawer hidden" aria-hidden="true">
+    <div class="drawer-header">
+      <h3 class="zh">詢價單</h3>
+      <h3 class="en hidden">Inquiry</h3>
+      <button id="close-inquiry" class="close">✕</button>
+    </div>
+    <div class="drawer-body">
+      <div id="inquiry-list"></div>
+
+      <div class="inquiry-actions">
+        <label class="field">
+          <span class="zh">收件地址</span><span class="en hidden">Delivery address</span>
+          <input id="req-address" placeholder="例：台北市信義區..." />
+        </label>
+        <label class="field">
+          <span class="zh">需求交期</span><span class="en hidden">Required lead time</span>
+          <input id="req-leadtime" placeholder="例如：2026-01-20" />
+        </label>
+        <label class="field">
+          <span class="zh">其他備註</span><span class="en hidden">Notes</span>
+          <input id="req-notes" placeholder="客製 LOGO / 包裝等" />
+        </label>
+
+        <div class="actions-row">
+          <button id="download-json" class="btn outline">匯出詢價（JSON）</button>
+          <button id="send-inquiry" class="btn primary">發送詢價（示範） / Send inquiry (demo)</button>
+        </div>
+        <p class="muted zh">此 Demo 不含後端，按下發送會顯示已發送的模擬回應。</p>
+        <p class="muted en hidden">This demo has no backend. Sending shows a simulated response.</p>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="zh">© UGIFT（暫定）— 台灣企業一站式採購示範</p>
+      <p class="en hidden">© UGIFT (demo) — One-stop procurement for Taiwan companies</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
